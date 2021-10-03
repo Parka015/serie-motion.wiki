@@ -1,4 +1,4 @@
-## Welcome to the IV-Proyecto wiki!
+Welcome to the IV-Proyecto wiki!
 
 ### ¿A quién está dirigida la aplicación?
 
