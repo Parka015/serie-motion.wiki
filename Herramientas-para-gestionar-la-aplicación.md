@@ -9,4 +9,4 @@ Poetry es una herramienta para la gestión de dependencias y el empaquetado en P
 
 * Para más información visitar la página oficial [aqui](https://python-poetry.org/docs/)
 
-## Gestor de tareas : Taskipy
+## Gestor de tareas : Invoke
