@@ -11,4 +11,4 @@ Poetry es una herramienta para la gestión de dependencias y el empaquetado en P
 
 ## Gestor de tareas : Invoke
 
-Es un gestor de tareas bastante conocido de Python y lo usaremos para automatizar tareas que puedan ser tediosas de realizar porque involucren varias ordenes. La otra opción fue taskipy pero hubo problemas durante su implantación e **Invoke** fue la alternativa 
+Es un gestor de tareas bastante conocido de Python y lo usaremos para automatizar tareas que puedan ser tediosas de realizar porque involucren varias ordenes. La otra opción fue taskipy pero hubo problemas durante su implantación e **Invoke** fue la alternativa, en cualquier caso, **Invoke** es bastante completo y facil de usar, por lo que cumple su cometido
